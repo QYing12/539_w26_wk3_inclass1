@@ -1,2 +1,2 @@
-# 539_w26_wk3_inclass1
-css
+# Intro to CSS Activity
+Week 2 or 3 in-class exercises for intro to CSS
